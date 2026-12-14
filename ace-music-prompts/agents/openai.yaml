@@ -1,0 +1,4 @@
+interface:
+  display_name: "ACE Music Prompts"
+  short_description: "Write paste-ready ACE Music descriptions and lyrics"
+  default_prompt: "Use $ace-music-prompts to write a Mandarin pop song with a memorable chorus and a paste-ready ACE Music description and lyrics."
